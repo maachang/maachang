@@ -408,4 +408,4 @@ if (fs.existsSync(frameworkBrowserJs)) {
 console.log(`✅ プロジェクト '${projectName}' の作成が完了しました！\n`);
 console.log(`起動方法:`);
 console.log(`  cd ${projectName}`);
-console.log(`  maachang (または bun run start)\n`);
+console.log(`  maachang (または "msrv" or "bun run start")\n`);
