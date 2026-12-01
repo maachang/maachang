@@ -80,7 +80,7 @@ maachang/ (フレームワーク本体)
 │   ├── db.js                    # bun:sqlite ラッパー
 │   ├── logger.js                # ロガーコア
 │   └── project/
-│       └── claude.md            # 新規プロジェクト用 CLAUDE.md テンプレート
+│       └── CLAUDE.md            # 新規プロジェクト用 CLAUDE.md テンプレート
 ├── public/                      # フレームワーク本体側は空（.gitkeep）
 ├── test/                        # 単体・統合テスト群
 ├── package.json

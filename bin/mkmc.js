@@ -392,7 +392,7 @@ module.exports = {
 `);
 
 // 11. .claude/CLAUDE.md
-const templateClaudeMd = path.join(frameworkDir, 'src', 'project', 'claude.md');
+const templateClaudeMd = path.join(frameworkDir, 'src', 'project', 'CLAUDE.md');
 if (fs.existsSync(templateClaudeMd)) {
     const rawTemplate = fs.readFileSync(templateClaudeMd, 'utf-8');
     const projectClaudeMd = rawTemplate.replaceAll('${PROJECT_NAME}', projectName);

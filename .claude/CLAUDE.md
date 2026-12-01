@@ -44,7 +44,7 @@ maachang（Bun.serve を使った超最小ローカルフレームワーク）�
 | ディレクトリ・ファイル | 役割 |
 |---|---|
 | `bin/` | maachang コマンド群 (`initMaachang`, `mkmc`, `maachang`, `mcbuild`) |
-| `src/` | フレームワークコア (`index.js`, `router.js`, `jhtml.js`, `context.js`, `db.js`, `logger.js`, `project/claude.md`) |
+| `src/` | フレームワークコア (`index.js`, `router.js`, `jhtml.js`, `context.js`, `db.js`, `logger.js`, `project/CLAUDE.md`) |
 | `modules/` | 組み込み共通モジュール群 (`session.js`, `logger.js`, `dateEx.js`, `format.js`, `encrypt.js`, `http.js`, `fileUtil.js`, `auth/`, `csv/`, `validate/`, `notification/`, `http/`) |
 | `conf/` | フレームワーク共通設定 (`mime.json` 等) |
 | `docs/` | 詳細仕様ドキュメント (`jhtml.md` 等) |
